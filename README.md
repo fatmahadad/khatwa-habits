@@ -1,5 +1,7 @@
 # Khatwa — خطوة
 
+![khatwa-habits screenshot](screenshot.png)
+
 A habit tracker in Arabic (RTL) with a daily progress ring and per-habit day marks.
 
 - **Tech:** Flutter, Dart, Material 3, unit and widget tests
